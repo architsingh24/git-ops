@@ -1,0 +1,2 @@
+[console_scripts]
+github-ops-mcp = github_ops_mcp.server:main

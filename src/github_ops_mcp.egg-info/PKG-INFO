@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: github-ops-mcp
+Version: 0.1.0
+Summary: MCP server for GitHub/git operations via gh + git CLIs
+Requires-Python: >=3.11
+Requires-Dist: mcp<2.0,>=1.2
+Provides-Extra: dashboard
+Requires-Dist: fastapi; extra == "dashboard"
+Requires-Dist: uvicorn; extra == "dashboard"
+Requires-Dist: httpx; extra == "dashboard"
+Requires-Dist: cryptography>=42; extra == "dashboard"
+Requires-Dist: anthropic<3,>=2; extra == "dashboard"
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: fastapi; extra == "dev"
+Requires-Dist: uvicorn; extra == "dev"
+Requires-Dist: httpx; extra == "dev"
+Requires-Dist: cryptography>=42; extra == "dev"
+Requires-Dist: anthropic<3,>=2; extra == "dev"
