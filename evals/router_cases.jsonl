@@ -1,0 +1,50 @@
+{"prompt": "clone octocat/Hello-World", "expected_tier": 0, "why": "direct git action"}
+{"prompt": "pull the latest changes in acme__demo", "expected_tier": 0, "why": "direct git action"}
+{"prompt": "checkout dev in acme__demo", "expected_tier": 0, "why": "direct git action"}
+{"prompt": "switch to the main branch", "expected_tier": 0, "why": "direct git action"}
+{"prompt": "list branches in acme__demo", "expected_tier": 0, "why": "plain listing"}
+{"prompt": "show branches", "expected_tier": 0, "why": "plain listing"}
+{"prompt": "git status for acme__demo", "expected_tier": 0, "why": "plain listing"}
+{"prompt": "show the last 5 commits", "expected_tier": 0, "why": "plain listing"}
+{"prompt": "list open issues on facebook/react", "expected_tier": 0, "why": "plain listing"}
+{"prompt": "list pull requests on vercel/next.js", "expected_tier": 0, "why": "plain listing"}
+{"prompt": "show the license of django/django", "expected_tier": 0, "why": "single fact lookup"}
+{"prompt": "get the topics for openai/whisper", "expected_tier": 0, "why": "single fact lookup"}
+{"prompt": "clone pallets/flask and list its branches", "expected_tier": 0, "why": "two direct actions"}
+{"prompt": "what branches does acme__demo have?", "expected_tier": 0, "why": "plain listing, question form"}
+{"prompt": "can you clone torvalds/linux for me", "expected_tier": 0, "why": "direct git action, polite form"}
+{"prompt": "is there anything uncommitted in acme__demo?", "expected_tier": 0, "why": "working tree status, question form"}
+{"prompt": "summarize facebook/react", "expected_tier": 1, "why": "summary"}
+{"prompt": "search for repositories about MCP servers", "expected_tier": 1, "why": "search"}
+{"prompt": "find repos for vector databases in rust", "expected_tier": 1, "why": "search"}
+{"prompt": "who are the top contributors of django/django", "expected_tier": 1, "why": "retrieval + light summary"}
+{"prompt": "what languages is kubernetes/kubernetes written in", "expected_tier": 1, "why": "retrieval"}
+{"prompt": "give me an overview of fastapi/fastapi", "expected_tier": 1, "why": "summary"}
+{"prompt": "read the README of tiangolo/sqlmodel and tell me what it does", "expected_tier": 1, "why": "README summary"}
+{"prompt": "how popular is vercel/next.js", "expected_tier": 1, "why": "stats summary"}
+{"prompt": "show the history of README.md in acme__demo", "expected_tier": 1, "why": "single-file history (doc lists it as tier 1)"}
+{"prompt": "what are the recent releases of golang/go", "expected_tier": 1, "why": "retrieval"}
+{"prompt": "tell me about rust-lang/rust", "expected_tier": 1, "why": "summary"}
+{"prompt": "how many stars and forks does pytorch/pytorch have", "expected_tier": 1, "why": "stats"}
+{"prompt": "summarize the open pull requests on microsoft/vscode", "expected_tier": 1, "why": "summary over a listing"}
+{"prompt": "which of my cloned repos has the most commits this year", "expected_tier": 1, "why": "retrieval across repos, light reasoning"}
+{"prompt": "find popular python web frameworks", "expected_tier": 1, "why": "search"}
+{"prompt": "what does the facebook/react repo contain", "expected_tier": 1, "why": "summary"}
+{"prompt": "show me the fork network of rust-lang/rust", "expected_tier": 1, "why": "retrieval"}
+{"prompt": "why does the build fail on the dev branch of acme__demo", "expected_tier": 2, "why": "debugging"}
+{"prompt": "debug the failing tests in acme__demo", "expected_tier": 2, "why": "debugging"}
+{"prompt": "find the root cause of the memory leak introduced in the last 10 commits", "expected_tier": 2, "why": "root cause analysis"}
+{"prompt": "audit vercel/next.js for security issues in recent PRs", "expected_tier": 2, "why": "security audit"}
+{"prompt": "compare the main and dev branches and explain what changed", "expected_tier": 2, "why": "multi-branch diff analysis"}
+{"prompt": "review PR #12 on acme/demo and tell me if it is safe to merge", "expected_tier": 2, "why": "code review"}
+{"prompt": "explain the difference between the v1 and v2 branches", "expected_tier": 2, "why": "diff reasoning"}
+{"prompt": "how should I resolve the merge conflict between feature and main", "expected_tier": 2, "why": "conflict resolution"}
+{"prompt": "is the architecture of fastapi/fastapi a good fit for a plugin system", "expected_tier": 2, "why": "architecture reasoning"}
+{"prompt": "what regressions could the latest diff in acme__demo introduce", "expected_tier": 2, "why": "risk reasoning over a diff"}
+{"prompt": "suggest how to refactor the sandbox module of this repo", "expected_tier": 2, "why": "refactoring advice"}
+{"prompt": "which of these two libraries is better for a large production app and why: django/django or pallets/flask", "expected_tier": 2, "why": "comparative judgement"}
+{"prompt": "look at the last 20 commits of acme__demo and tell me which one most likely broke login", "expected_tier": 2, "why": "debugging across history"}
+{"prompt": "are there vulnerable dependencies in acme__demo", "expected_tier": 2, "why": "security analysis"}
+{"prompt": "what's the trade-off between rebasing and merging for this repo's workflow", "expected_tier": 2, "why": "reasoning"}
+{"prompt": "explain why the CI checks on PR #5 of acme/demo are failing", "expected_tier": 2, "why": "debugging"}
+{"prompt": "I'm planning to split this monorepo into three services; given its commit history and contributors, how should I draw the boundaries and what risks should I watch for during the migration over the next quarter?", "expected_tier": 2, "why": "long, open-ended planning"}

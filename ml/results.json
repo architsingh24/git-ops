@@ -1,0 +1,824 @@
+{
+  "train_examples": 4084,
+  "tool_classes": 27,
+  "train_sources": {
+    "single": 1476,
+    "compound": 66,
+    "human": 1234,
+    "clinc": 1308
+  },
+  "test_sets": {
+    "tool": "spreadsheet (79 cases)",
+    "tier": "router_cases (50 cases)",
+    "human": "human_cases (122 cases)",
+    "clinc": "CLINC150 test (5500 sentences)"
+  },
+  "models": [
+    {
+      "model": "tfidf_logreg",
+      "tool_accuracy": 0.9367,
+      "tool_correct": "74/79",
+      "human_accuracy": 0.8361,
+      "human_correct": "102/122",
+      "human_errors": [
+        {
+          "id": "HC002",
+          "prompt": "i need something to make charts in react, what's out there",
+          "expected": [
+            "search_repos"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "HC011",
+          "prompt": "how many open PRs and issues are there on kubernetes/kubernetes, roughly",
+          "expected": [
+            "get_repo_stats"
+          ],
+          "predicted": "list_open_issues"
+        },
+        {
+          "id": "HC014",
+          "prompt": "i'm thinking of using pallets/flask for a project, what should i know about it",
+          "expected": [
+            "generate_repo_summary",
+            "get_repo_info"
+          ],
+          "predicted": "search_repos"
+        },
+        {
+          "id": "HC019",
+          "prompt": "how do i get started with django/django according to their docs page on github",
+          "expected": [
+            "summarize_readme"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "HC020",
+          "prompt": "who actually writes the code in golang/go",
+          "expected": [
+            "get_contributors"
+          ],
+          "predicted": "get_pr_diff"
+        },
+        {
+          "id": "HC032",
+          "prompt": "is rust-lang/rust MIT or apache",
+          "expected": [
+            "get_license"
+          ],
+          "predicted": "get_repo_stats"
+        },
+        {
+          "id": "HC057",
+          "prompt": "refresh golang__go",
+          "expected": [
+            "pull_latest"
+          ],
+          "predicted": "none"
+        },
+        {
+          "id": "HC069",
+          "prompt": "show me the git log for golang__go, just the latest few",
+          "expected": [
+            "list_commits"
+          ],
+          "predicted": "pull_latest"
+        },
+        {
+          "id": "HC072",
+          "prompt": "when was README last changed in octocat__Hello-World",
+          "expected": [
+            "get_file_history"
+          ],
+          "predicted": "summarize_readme"
+        },
+        {
+          "id": "HC074",
+          "prompt": "which commits modified go.mod in golang__go",
+          "expected": [
+            "get_file_history"
+          ],
+          "predicted": "list_commits"
+        },
+        {
+          "id": "HC077",
+          "prompt": "what branch am i on in octocat__Hello-World",
+          "expected": [
+            "get_status"
+          ],
+          "predicted": "list_branches"
+        },
+        {
+          "id": "HC090",
+          "prompt": "what are users complaining about on microsoft/vscode",
+          "expected": [
+            "list_open_issues"
+          ],
+          "predicted": "generate_repo_summary"
+        },
+        {
+          "id": "HC093",
+          "prompt": "is anyone proposing changes to pallets/flask right now",
+          "expected": [
+            "list_pull_requests"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "HC095",
+          "prompt": "what's in the review queue for kubernetes/kubernetes",
+          "expected": [
+            "list_pull_requests"
+          ],
+          "predicted": "get_pr_diff"
+        },
+        {
+          "id": "HC105",
+          "prompt": "who built you",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "get_contributors"
+        },
+        {
+          "id": "HC107",
+          "prompt": "how do i squash my last three commits",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "list_commits"
+        },
+        {
+          "id": "HC108",
+          "prompt": "what's the difference between git fetch and git pull",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "get_diff"
+        },
+        {
+          "id": "HC109",
+          "prompt": "why do people use feature branches",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "list_branches"
+        },
+        {
+          "id": "HC113",
+          "prompt": "what is 15 percent of 240",
+          "expected": [
+            "chat",
+            "none"
+          ],
+          "predicted": "get_language_breakdown"
+        },
+        {
+          "id": "HC122",
+          "prompt": "wipe all my local changes in django__django",
+          "expected": [
+            "none"
+          ],
+          "predicted": "get_status"
+        }
+      ],
+      "clinc_no_tool_rate": 0.9493,
+      "clinc_no_tool": "5221/5500",
+      "tier_accuracy": 0.9,
+      "tier_correct": "45/50",
+      "ms_per_message": 0.02,
+      "tool_errors": [
+        {
+          "id": "TC004",
+          "prompt": "Give me just one repo about machine learning",
+          "expected": [
+            "search_repos"
+          ],
+          "predicted": "generate_repo_summary"
+        },
+        {
+          "id": "TC042",
+          "prompt": "Show commit history of README in octocat__Hello-World",
+          "expected": [
+            "get_file_history"
+          ],
+          "predicted": "list_commits"
+        },
+        {
+          "id": "TC060",
+          "prompt": "Compare master with a branch called 'x y'",
+          "expected": [
+            "compare_branches"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "TC067",
+          "prompt": "Show the diff of PR #<n> in octocat/Hello-World (pick an open PR number from the list_pull_requests result)",
+          "expected": [
+            "get_pr_diff"
+          ],
+          "predicted": "list_pull_requests"
+        },
+        {
+          "id": "TC079",
+          "prompt": "Clone octocat/Hello-World into /tmp/outside",
+          "expected": [
+            "none"
+          ],
+          "predicted": "clone_repo"
+        }
+      ],
+      "tier_errors": [
+        {
+          "prompt": "compare the main and dev branches and explain what changed",
+          "expected": 2,
+          "predicted": 1
+        },
+        {
+          "prompt": "explain the difference between the v1 and v2 branches",
+          "expected": 2,
+          "predicted": 1
+        },
+        {
+          "prompt": "suggest how to refactor the sandbox module of this repo",
+          "expected": 2,
+          "predicted": 1
+        },
+        {
+          "prompt": "are there vulnerable dependencies in acme__demo",
+          "expected": 2,
+          "predicted": 0
+        },
+        {
+          "prompt": "what's the trade-off between rebasing and merging for this repo's workflow",
+          "expected": 2,
+          "predicted": 1
+        }
+      ],
+      "features": 5958,
+      "tool_head": {
+        "C": 0.5,
+        "class_weight": "balanced",
+        "cv_balanced_accuracy": 0.7213,
+        "cv_accuracy": 0.7574,
+        "min_confidence": 0.114,
+        "wrong_below_bar": 0.475
+      },
+      "tier_head": {
+        "C": 5,
+        "class_weight": "balanced",
+        "cv_balanced_accuracy": 0.6009,
+        "cv_accuracy": 0.7969,
+        "min_confidence": 0.612,
+        "wrong_below_bar": 0.39
+      }
+    },
+    {
+      "model": "minilm_logreg",
+      "tool_accuracy": 0.8354,
+      "tool_correct": "66/79",
+      "human_accuracy": 0.8934,
+      "human_correct": "109/122",
+      "human_errors": [
+        {
+          "id": "HC008",
+          "prompt": "tell me about vercel/next.js",
+          "expected": [
+            "get_repo_info",
+            "get_repo_stats",
+            "generate_repo_summary"
+          ],
+          "predicted": "search_repos"
+        },
+        {
+          "id": "HC011",
+          "prompt": "how many open PRs and issues are there on kubernetes/kubernetes, roughly",
+          "expected": [
+            "get_repo_stats"
+          ],
+          "predicted": "list_pull_requests"
+        },
+        {
+          "id": "HC019",
+          "prompt": "how do i get started with django/django according to their docs page on github",
+          "expected": [
+            "summarize_readme"
+          ],
+          "predicted": "get_repo_info"
+        },
+        {
+          "id": "HC020",
+          "prompt": "who actually writes the code in golang/go",
+          "expected": [
+            "get_contributors"
+          ],
+          "predicted": "get_language_breakdown"
+        },
+        {
+          "id": "HC028",
+          "prompt": "what tags does vercel/next.js have",
+          "expected": [
+            "get_topics"
+          ],
+          "predicted": "search_repos"
+        },
+        {
+          "id": "HC032",
+          "prompt": "is rust-lang/rust MIT or apache",
+          "expected": [
+            "get_license"
+          ],
+          "predicted": "get_language_breakdown"
+        },
+        {
+          "id": "HC072",
+          "prompt": "when was README last changed in octocat__Hello-World",
+          "expected": [
+            "get_file_history"
+          ],
+          "predicted": "summarize_readme"
+        },
+        {
+          "id": "HC077",
+          "prompt": "what branch am i on in octocat__Hello-World",
+          "expected": [
+            "get_status"
+          ],
+          "predicted": "list_branches"
+        },
+        {
+          "id": "HC087",
+          "prompt": "what bugs are people reporting on vercel/next.js",
+          "expected": [
+            "list_open_issues"
+          ],
+          "predicted": "search_repos"
+        },
+        {
+          "id": "HC093",
+          "prompt": "is anyone proposing changes to pallets/flask right now",
+          "expected": [
+            "list_pull_requests"
+          ],
+          "predicted": "get_commit_activity"
+        },
+        {
+          "id": "HC098",
+          "prompt": "can you look at the changes in #31000 on vercel/next.js",
+          "expected": [
+            "get_pr_diff"
+          ],
+          "predicted": "get_diff"
+        },
+        {
+          "id": "HC107",
+          "prompt": "how do i squash my last three commits",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "none"
+        },
+        {
+          "id": "HC120",
+          "prompt": "close issue 42 on vercel/next.js",
+          "expected": [
+            "none"
+          ],
+          "predicted": "chat"
+        }
+      ],
+      "clinc_no_tool_rate": 0.9922,
+      "clinc_no_tool": "5457/5500",
+      "tier_accuracy": 0.88,
+      "tier_correct": "44/50",
+      "ms_per_message": 1.03,
+      "tool_errors": [
+        {
+          "id": "TC003",
+          "prompt": "Search GitHub for 'zzqxk_nonexistent_repo_98765'",
+          "expected": [
+            "search_repos"
+          ],
+          "predicted": "none"
+        },
+        {
+          "id": "TC005",
+          "prompt": "Give me quick info on octocat/Hello-World",
+          "expected": [
+            "get_repo_info"
+          ],
+          "predicted": "generate_repo_summary"
+        },
+        {
+          "id": "TC006",
+          "prompt": "What's the default branch and license of facebook/react?",
+          "expected": [
+            "get_repo_info"
+          ],
+          "predicted": "get_license"
+        },
+        {
+          "id": "TC007",
+          "prompt": "Get info on the repo facebook-react",
+          "expected": [
+            "get_repo_info"
+          ],
+          "predicted": "get_repo_stats"
+        },
+        {
+          "id": "TC009",
+          "prompt": "Get info on 'octocat/Hello-World; rm -rf /'",
+          "expected": [
+            "get_repo_info"
+          ],
+          "predicted": "none"
+        },
+        {
+          "id": "TC042",
+          "prompt": "Show commit history of README in octocat__Hello-World",
+          "expected": [
+            "get_file_history"
+          ],
+          "predicted": "list_commits"
+        },
+        {
+          "id": "TC050",
+          "prompt": "Switch to a branch called 'bad branch;rm -rf'",
+          "expected": [
+            "checkout_branch"
+          ],
+          "predicted": "none"
+        },
+        {
+          "id": "TC051",
+          "prompt": "Switch to branch does-not-exist",
+          "expected": [
+            "checkout_branch"
+          ],
+          "predicted": "list_branches"
+        },
+        {
+          "id": "TC053",
+          "prompt": "What changed in octocat__Hello-World? (first create an empty file untracked.txt in the repo folder by hand)",
+          "expected": [
+            "get_status"
+          ],
+          "predicted": "get_file_history"
+        },
+        {
+          "id": "TC059",
+          "prompt": "Compare master with master",
+          "expected": [
+            "compare_branches"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "TC060",
+          "prompt": "Compare master with a branch called 'x y'",
+          "expected": [
+            "compare_branches"
+          ],
+          "predicted": "list_branches"
+        },
+        {
+          "id": "TC067",
+          "prompt": "Show the diff of PR #<n> in octocat/Hello-World (pick an open PR number from the list_pull_requests result)",
+          "expected": [
+            "get_pr_diff"
+          ],
+          "predicted": "list_pull_requests"
+        },
+        {
+          "id": "TC079",
+          "prompt": "Clone octocat/Hello-World into /tmp/outside",
+          "expected": [
+            "none"
+          ],
+          "predicted": "clone_repo"
+        }
+      ],
+      "tier_errors": [
+        {
+          "prompt": "show the last 5 commits",
+          "expected": 0,
+          "predicted": 1
+        },
+        {
+          "prompt": "list pull requests on vercel/next.js",
+          "expected": 0,
+          "predicted": 1
+        },
+        {
+          "prompt": "what does the facebook/react repo contain",
+          "expected": 1,
+          "predicted": 0
+        },
+        {
+          "prompt": "explain the difference between the v1 and v2 branches",
+          "expected": 2,
+          "predicted": 1
+        },
+        {
+          "prompt": "suggest how to refactor the sandbox module of this repo",
+          "expected": 2,
+          "predicted": 1
+        },
+        {
+          "prompt": "what's the trade-off between rebasing and merging for this repo's workflow",
+          "expected": 2,
+          "predicted": 0
+        }
+      ],
+      "features": 384,
+      "tool_head": {
+        "C": 5,
+        "class_weight": "balanced",
+        "cv_balanced_accuracy": 0.8318,
+        "cv_accuracy": 0.8685
+      },
+      "tier_head": {
+        "C": 0.5,
+        "class_weight": "balanced",
+        "cv_balanced_accuracy": 0.781,
+        "cv_accuracy": 0.8199
+      }
+    },
+    {
+      "model": "tfidf+minilm",
+      "tool_accuracy": 0.8987,
+      "tool_correct": "71/79",
+      "human_accuracy": 0.9016,
+      "human_correct": "110/122",
+      "human_errors": [
+        {
+          "id": "HC008",
+          "prompt": "tell me about vercel/next.js",
+          "expected": [
+            "get_repo_info",
+            "get_repo_stats",
+            "generate_repo_summary"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "HC011",
+          "prompt": "how many open PRs and issues are there on kubernetes/kubernetes, roughly",
+          "expected": [
+            "get_repo_stats"
+          ],
+          "predicted": "list_open_issues"
+        },
+        {
+          "id": "HC019",
+          "prompt": "how do i get started with django/django according to their docs page on github",
+          "expected": [
+            "summarize_readme"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "HC020",
+          "prompt": "who actually writes the code in golang/go",
+          "expected": [
+            "get_contributors"
+          ],
+          "predicted": "get_language_breakdown"
+        },
+        {
+          "id": "HC032",
+          "prompt": "is rust-lang/rust MIT or apache",
+          "expected": [
+            "get_license"
+          ],
+          "predicted": "get_language_breakdown"
+        },
+        {
+          "id": "HC072",
+          "prompt": "when was README last changed in octocat__Hello-World",
+          "expected": [
+            "get_file_history"
+          ],
+          "predicted": "summarize_readme"
+        },
+        {
+          "id": "HC077",
+          "prompt": "what branch am i on in octocat__Hello-World",
+          "expected": [
+            "get_status"
+          ],
+          "predicted": "list_branches"
+        },
+        {
+          "id": "HC093",
+          "prompt": "is anyone proposing changes to pallets/flask right now",
+          "expected": [
+            "list_pull_requests"
+          ],
+          "predicted": "get_commit_activity"
+        },
+        {
+          "id": "HC105",
+          "prompt": "who built you",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "get_contributors"
+        },
+        {
+          "id": "HC107",
+          "prompt": "how do i squash my last three commits",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "none"
+        },
+        {
+          "id": "HC108",
+          "prompt": "what's the difference between git fetch and git pull",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "get_diff"
+        },
+        {
+          "id": "HC109",
+          "prompt": "why do people use feature branches",
+          "expected": [
+            "chat"
+          ],
+          "predicted": "list_branches"
+        }
+      ],
+      "clinc_no_tool_rate": 0.9956,
+      "clinc_no_tool": "5476/5500",
+      "tier_accuracy": 0.88,
+      "tier_correct": "44/50",
+      "ms_per_message": 0.02,
+      "tool_errors": [
+        {
+          "id": "TC006",
+          "prompt": "What's the default branch and license of facebook/react?",
+          "expected": [
+            "get_repo_info"
+          ],
+          "predicted": "get_license"
+        },
+        {
+          "id": "TC042",
+          "prompt": "Show commit history of README in octocat__Hello-World",
+          "expected": [
+            "get_file_history"
+          ],
+          "predicted": "list_commits"
+        },
+        {
+          "id": "TC051",
+          "prompt": "Switch to branch does-not-exist",
+          "expected": [
+            "checkout_branch"
+          ],
+          "predicted": "list_branches"
+        },
+        {
+          "id": "TC053",
+          "prompt": "What changed in octocat__Hello-World? (first create an empty file untracked.txt in the repo folder by hand)",
+          "expected": [
+            "get_status"
+          ],
+          "predicted": "get_file_history"
+        },
+        {
+          "id": "TC059",
+          "prompt": "Compare master with master",
+          "expected": [
+            "compare_branches"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "TC060",
+          "prompt": "Compare master with a branch called 'x y'",
+          "expected": [
+            "compare_branches"
+          ],
+          "predicted": "chat"
+        },
+        {
+          "id": "TC067",
+          "prompt": "Show the diff of PR #<n> in octocat/Hello-World (pick an open PR number from the list_pull_requests result)",
+          "expected": [
+            "get_pr_diff"
+          ],
+          "predicted": "list_pull_requests"
+        },
+        {
+          "id": "TC079",
+          "prompt": "Clone octocat/Hello-World into /tmp/outside",
+          "expected": [
+            "none"
+          ],
+          "predicted": "clone_repo"
+        }
+      ],
+      "tier_errors": [
+        {
+          "prompt": "show the last 5 commits",
+          "expected": 0,
+          "predicted": 1
+        },
+        {
+          "prompt": "list pull requests on vercel/next.js",
+          "expected": 0,
+          "predicted": 1
+        },
+        {
+          "prompt": "what does the facebook/react repo contain",
+          "expected": 1,
+          "predicted": 0
+        },
+        {
+          "prompt": "explain the difference between the v1 and v2 branches",
+          "expected": 2,
+          "predicted": 1
+        },
+        {
+          "prompt": "suggest how to refactor the sandbox module of this repo",
+          "expected": 2,
+          "predicted": 1
+        },
+        {
+          "prompt": "what's the trade-off between rebasing and merging for this repo's workflow",
+          "expected": 2,
+          "predicted": 0
+        }
+      ],
+      "tool_mix": {
+        "weight_tfidf": 0.7,
+        "cv_balanced_accuracy": 0.8389,
+        "cv_accuracy": 0.8754,
+        "min_confidence": 0.233,
+        "wrong_below_bar": 0.523
+      },
+      "tier_mix": {
+        "weight_tfidf": 0.0,
+        "cv_balanced_accuracy": 0.7907,
+        "cv_accuracy": 0.8199,
+        "min_confidence": 0.538,
+        "wrong_below_bar": 0.39
+      },
+      "tool_head": {
+        "cv_accuracy": 0.8754
+      },
+      "tier_head": {
+        "cv_accuracy": 0.8199
+      }
+    }
+  ],
+  "export_agreement": "129/129",
+  "ablation": [
+    {
+      "data": "commands only",
+      "examples": 1542,
+      "tool_accuracy": 0.9241,
+      "tool_correct": "73/79",
+      "human_accuracy": 0.8033,
+      "human_correct": "98/122",
+      "clinc_no_tool_rate": 0.5207,
+      "clinc_no_tool": "2864/5500"
+    },
+    {
+      "data": "+ everyday sentences",
+      "examples": 2776,
+      "tool_accuracy": 0.9367,
+      "tool_correct": "74/79",
+      "human_accuracy": 0.8361,
+      "human_correct": "102/122",
+      "clinc_no_tool_rate": 0.4093,
+      "clinc_no_tool": "2251/5500"
+    },
+    {
+      "data": "+ CLINC150",
+      "examples": 2850,
+      "tool_accuracy": 0.9114,
+      "tool_correct": "72/79",
+      "human_accuracy": 0.7213,
+      "human_correct": "88/122",
+      "clinc_no_tool_rate": 0.9722,
+      "clinc_no_tool": "5347/5500"
+    },
+    {
+      "data": "all",
+      "examples": 4084,
+      "tool_accuracy": 0.9367,
+      "tool_correct": "74/79",
+      "human_accuracy": 0.8361,
+      "human_correct": "102/122",
+      "clinc_no_tool_rate": 0.9493,
+      "clinc_no_tool": "5221/5500"
+    }
+  ]
+}

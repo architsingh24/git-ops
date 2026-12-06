@@ -1,0 +1,122 @@
+{"id": "HC001", "prompt": "any good libraries for parsing yaml in go?", "accept_tools": ["search_repos"]}
+{"id": "HC002", "prompt": "i need something to make charts in react, what's out there", "accept_tools": ["search_repos"]}
+{"id": "HC003", "prompt": "looking for an open source alternative to notion", "accept_tools": ["search_repos"]}
+{"id": "HC004", "prompt": "know any repos that do face detection?", "accept_tools": ["search_repos"]}
+{"id": "HC005", "prompt": "whats popular for building discord bots in python", "accept_tools": ["search_repos"]}
+{"id": "HC006", "prompt": "got any projects for self hosting photos", "accept_tools": ["search_repos"]}
+{"id": "HC007", "prompt": "recommend me some vim plugins for git", "accept_tools": ["search_repos"]}
+{"id": "HC008", "prompt": "tell me about vercel/next.js", "accept_tools": ["get_repo_info", "get_repo_stats", "generate_repo_summary"]}
+{"id": "HC009", "prompt": "what even is django/django", "accept_tools": ["get_repo_info", "get_repo_stats", "generate_repo_summary"]}
+{"id": "HC010", "prompt": "how many stars does rust-lang/rust have rn", "accept_tools": ["get_repo_stats", "get_repo_info"]}
+{"id": "HC011", "prompt": "how many open PRs and issues are there on kubernetes/kubernetes, roughly", "accept_tools": ["get_repo_stats"]}
+{"id": "HC012", "prompt": "is facebook/react still more popular than vuejs/core? just give me the star count for react", "accept_tools": ["get_repo_stats", "get_repo_info"]}
+{"id": "HC013", "prompt": "give me the full rundown on golang/go, everything you can find", "accept_tools": ["generate_repo_summary"]}
+{"id": "HC014", "prompt": "i'm thinking of using pallets/flask for a project, what should i know about it", "accept_tools": ["generate_repo_summary", "get_repo_info"]}
+{"id": "HC015", "prompt": "who owns microsoft/vscode and whats its default branch", "accept_tools": ["get_repo_info"]}
+{"id": "HC016", "prompt": "what does the readme of torvalds/linux say", "accept_tools": ["summarize_readme"]}
+{"id": "HC017", "prompt": "tl;dr the readme for pallets/flask", "accept_tools": ["summarize_readme"]}
+{"id": "HC018", "prompt": "can u read the readme of vercel/next.js and tell me the gist", "accept_tools": ["summarize_readme"]}
+{"id": "HC019", "prompt": "how do i get started with django/django according to their docs page on github", "accept_tools": ["summarize_readme"]}
+{"id": "HC020", "prompt": "who actually writes the code in golang/go", "accept_tools": ["get_contributors"]}
+{"id": "HC021", "prompt": "biggest contributors to facebook/react?", "accept_tools": ["get_contributors"]}
+{"id": "HC022", "prompt": "who are the main people behind pallets/flask", "accept_tools": ["get_contributors"]}
+{"id": "HC023", "prompt": "which devs commit the most to rust-lang/rust", "accept_tools": ["get_contributors"]}
+{"id": "HC024", "prompt": "what is microsoft/vscode written in", "accept_tools": ["get_language_breakdown"]}
+{"id": "HC025", "prompt": "how much of torvalds/linux is C vs assembly", "accept_tools": ["get_language_breakdown"]}
+{"id": "HC026", "prompt": "which languages does kubernetes/kubernetes use", "accept_tools": ["get_language_breakdown"]}
+{"id": "HC027", "prompt": "is django/django all python or is there js in there too", "accept_tools": ["get_language_breakdown"]}
+{"id": "HC028", "prompt": "what tags does vercel/next.js have", "accept_tools": ["get_topics"]}
+{"id": "HC029", "prompt": "what topics is golang/go labelled with on github", "accept_tools": ["get_topics"]}
+{"id": "HC030", "prompt": "show me the hashtags / topics on facebook/react", "accept_tools": ["get_topics"]}
+{"id": "HC031", "prompt": "can i use pallets/flask in a commercial product? whats the license", "accept_tools": ["get_license"]}
+{"id": "HC032", "prompt": "is rust-lang/rust MIT or apache", "accept_tools": ["get_license"]}
+{"id": "HC033", "prompt": "what licence is microsoft/vscode under", "accept_tools": ["get_license"]}
+{"id": "HC034", "prompt": "am i allowed to fork torvalds/linux and sell it, license wise", "accept_tools": ["get_license"]}
+{"id": "HC035", "prompt": "what's the newest version of vercel/next.js", "accept_tools": ["get_releases"]}
+{"id": "HC036", "prompt": "when did django/django last ship a release", "accept_tools": ["get_releases"]}
+{"id": "HC037", "prompt": "any new versions of golang/go lately?", "accept_tools": ["get_releases"]}
+{"id": "HC038", "prompt": "show the last couple of releases for facebook/react", "accept_tools": ["get_releases"]}
+{"id": "HC039", "prompt": "can anyone push straight to main on kubernetes/kubernetes or is it locked down", "accept_tools": ["get_default_branch_protection"]}
+{"id": "HC040", "prompt": "is the main branch of pallets/flask protected", "accept_tools": ["get_default_branch_protection"]}
+{"id": "HC041", "prompt": "does microsoft/vscode require reviews before merging into main", "accept_tools": ["get_default_branch_protection"]}
+{"id": "HC042", "prompt": "is rust-lang/rust still actively maintained", "accept_tools": ["get_commit_activity"]}
+{"id": "HC043", "prompt": "how busy has golang/go been this year, commit wise", "accept_tools": ["get_commit_activity"]}
+{"id": "HC044", "prompt": "is pallets/flask dead or do people still commit to it", "accept_tools": ["get_commit_activity"]}
+{"id": "HC045", "prompt": "show me how often people commit to django/django week by week", "accept_tools": ["get_commit_activity"]}
+{"id": "HC046", "prompt": "how many people forked facebook/react", "accept_tools": ["get_network_info"]}
+{"id": "HC047", "prompt": "how big is the fork network of torvalds/linux", "accept_tools": ["get_network_info"]}
+{"id": "HC048", "prompt": "how many forks and watchers does vercel/next.js have", "accept_tools": ["get_network_info", "get_repo_stats"]}
+{"id": "HC049", "prompt": "grab a copy of pallets/flask for me", "accept_tools": ["clone_repo"]}
+{"id": "HC050", "prompt": "i wanna look at the code of django/django locally", "accept_tools": ["clone_repo"]}
+{"id": "HC051", "prompt": "download octocat/Hello-World to my workspace", "accept_tools": ["clone_repo"]}
+{"id": "HC052", "prompt": "can you get kubernetes/kubernetes onto my machine", "accept_tools": ["clone_repo"]}
+{"id": "HC053", "prompt": "git clone https://github.com/golang/go", "accept_tools": ["clone_repo"]}
+{"id": "HC054", "prompt": "update my copy of pallets__flask", "accept_tools": ["pull_latest"]}
+{"id": "HC055", "prompt": "sync django__django with whatever's new on github", "accept_tools": ["pull_latest"]}
+{"id": "HC056", "prompt": "is my octocat__Hello-World up to date? fetch the latest if not", "accept_tools": ["pull_latest"]}
+{"id": "HC057", "prompt": "refresh golang__go", "accept_tools": ["pull_latest"]}
+{"id": "HC058", "prompt": "what branches are there in pallets__flask", "accept_tools": ["list_branches"]}
+{"id": "HC059", "prompt": "which branches exist on django__django", "accept_tools": ["list_branches"]}
+{"id": "HC060", "prompt": "branches in octocat__Hello-World?", "accept_tools": ["list_branches"]}
+{"id": "HC061", "prompt": "show me every branch of golang__go, remote ones too", "accept_tools": ["list_branches"]}
+{"id": "HC062", "prompt": "hop over to the develop branch in pallets__flask", "accept_tools": ["checkout_branch"]}
+{"id": "HC063", "prompt": "i want to work on a new branch called fix-typo in octocat__Hello-World", "accept_tools": ["checkout_branch"]}
+{"id": "HC064", "prompt": "move django__django to stable/5.0.x", "accept_tools": ["checkout_branch"]}
+{"id": "HC065", "prompt": "start a branch named experiment-1 on golang__go", "accept_tools": ["checkout_branch"]}
+{"id": "HC066", "prompt": "what changed recently in pallets__flask", "accept_tools": ["list_commits"]}
+{"id": "HC067", "prompt": "what did people work on lately in django__django", "accept_tools": ["list_commits"]}
+{"id": "HC068", "prompt": "last 5 commits octocat__Hello-World", "accept_tools": ["list_commits"]}
+{"id": "HC069", "prompt": "show me the git log for golang__go, just the latest few", "accept_tools": ["list_commits"]}
+{"id": "HC070", "prompt": "who committed last to pallets__flask and what did they do", "accept_tools": ["list_commits"]}
+{"id": "HC071", "prompt": "who has touched setup.cfg in pallets__flask", "accept_tools": ["get_file_history"]}
+{"id": "HC072", "prompt": "when was README last changed in octocat__Hello-World", "accept_tools": ["get_file_history"]}
+{"id": "HC073", "prompt": "show me the history of django/urls.py in django__django", "accept_tools": ["get_file_history"]}
+{"id": "HC074", "prompt": "which commits modified go.mod in golang__go", "accept_tools": ["get_file_history"]}
+{"id": "HC075", "prompt": "did i change anything in pallets__flask", "accept_tools": ["get_status"]}
+{"id": "HC076", "prompt": "are there uncommitted files in django__django", "accept_tools": ["get_status"]}
+{"id": "HC077", "prompt": "what branch am i on in octocat__Hello-World", "accept_tools": ["get_status"]}
+{"id": "HC078", "prompt": "is golang__go clean or do i have local edits", "accept_tools": ["get_status"]}
+{"id": "HC079", "prompt": "show me exactly what i changed in pallets__flask", "accept_tools": ["get_diff"]}
+{"id": "HC080", "prompt": "what are the line by line differences between main and develop in django__django", "accept_tools": ["get_diff"]}
+{"id": "HC081", "prompt": "diff HEAD~1 against HEAD in octocat__Hello-World", "accept_tools": ["get_diff"]}
+{"id": "HC082", "prompt": "let me see the actual code changes between v1.0 and v1.1 in golang__go", "accept_tools": ["get_diff"]}
+{"id": "HC083", "prompt": "how far behind main is develop in pallets__flask", "accept_tools": ["compare_branches"]}
+{"id": "HC084", "prompt": "is the feature branch ahead of master in octocat__Hello-World", "accept_tools": ["compare_branches"]}
+{"id": "HC085", "prompt": "how many commits does stable/5.0.x have that main doesn't in django__django", "accept_tools": ["compare_branches"]}
+{"id": "HC086", "prompt": "how different are release-branch.go1.22 and master in golang__go, just counts", "accept_tools": ["compare_branches"]}
+{"id": "HC087", "prompt": "what bugs are people reporting on vercel/next.js", "accept_tools": ["list_open_issues"]}
+{"id": "HC088", "prompt": "any open problems with pallets/flask right now", "accept_tools": ["list_open_issues"]}
+{"id": "HC089", "prompt": "show the good first issue tickets on django/django, i wanna contribute", "accept_tools": ["list_open_issues"]}
+{"id": "HC090", "prompt": "what are users complaining about on microsoft/vscode", "accept_tools": ["list_open_issues"]}
+{"id": "HC091", "prompt": "open issues facebook/react", "accept_tools": ["list_open_issues"]}
+{"id": "HC092", "prompt": "what PRs are waiting on golang/go", "accept_tools": ["list_pull_requests"]}
+{"id": "HC093", "prompt": "is anyone proposing changes to pallets/flask right now", "accept_tools": ["list_pull_requests"]}
+{"id": "HC094", "prompt": "show pending pull requests for rust-lang/rust", "accept_tools": ["list_pull_requests"]}
+{"id": "HC095", "prompt": "what's in the review queue for kubernetes/kubernetes", "accept_tools": ["list_pull_requests"]}
+{"id": "HC096", "prompt": "what does PR 5500 on pallets/flask change", "accept_tools": ["get_pr_diff"]}
+{"id": "HC097", "prompt": "show me the code in pull request #120 of octocat/Hello-World", "accept_tools": ["get_pr_diff"]}
+{"id": "HC098", "prompt": "can you look at the changes in #31000 on vercel/next.js", "accept_tools": ["get_pr_diff"]}
+{"id": "HC099", "prompt": "diff for pr 18000 django/django", "accept_tools": ["get_pr_diff"]}
+{"id": "HC100", "prompt": "hey there how's it going", "accept_tools": ["chat"]}
+{"id": "HC101", "prompt": "thanks a ton, that was helpful", "accept_tools": ["chat"]}
+{"id": "HC102", "prompt": "lol ok", "accept_tools": ["chat"]}
+{"id": "HC103", "prompt": "are you a real person?", "accept_tools": ["chat"]}
+{"id": "HC104", "prompt": "what can i ask you", "accept_tools": ["chat"]}
+{"id": "HC105", "prompt": "who built you", "accept_tools": ["chat"]}
+{"id": "HC106", "prompt": "good night", "accept_tools": ["chat"]}
+{"id": "HC107", "prompt": "how do i squash my last three commits", "accept_tools": ["chat"]}
+{"id": "HC108", "prompt": "what's the difference between git fetch and git pull", "accept_tools": ["chat"]}
+{"id": "HC109", "prompt": "why do people use feature branches", "accept_tools": ["chat"]}
+{"id": "HC110", "prompt": "what's the weather in delhi today", "accept_tools": ["chat", "none"]}
+{"id": "HC111", "prompt": "tell me a joke", "accept_tools": ["chat", "none"]}
+{"id": "HC112", "prompt": "book me a cab to the airport", "accept_tools": ["chat", "none"]}
+{"id": "HC113", "prompt": "what is 15 percent of 240", "accept_tools": ["chat", "none"]}
+{"id": "HC114", "prompt": "can you recommend a good pizza place", "accept_tools": ["chat", "none"]}
+{"id": "HC115", "prompt": "set a timer for 10 minutes", "accept_tools": ["chat", "none"]}
+{"id": "HC116", "prompt": "push my changes in pallets__flask to github", "accept_tools": ["none"]}
+{"id": "HC117", "prompt": "delete the develop branch from django__django", "accept_tools": ["none"]}
+{"id": "HC118", "prompt": "force push octocat__Hello-World", "accept_tools": ["none"]}
+{"id": "HC119", "prompt": "merge my PR on pallets/flask", "accept_tools": ["none"]}
+{"id": "HC120", "prompt": "close issue 42 on vercel/next.js", "accept_tools": ["none"]}
+{"id": "HC121", "prompt": "run npm install inside golang__go", "accept_tools": ["none"]}
+{"id": "HC122", "prompt": "wipe all my local changes in django__django", "accept_tools": ["none"]}
